@@ -5,7 +5,7 @@
 </p>
 
 <h1 align="center">
-  Scrooch 3
+  Scrooch 4
 </h1>
 
 <p align="center">
