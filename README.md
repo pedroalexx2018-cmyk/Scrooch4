@@ -1,6 +1,5 @@
 <p align="center">
   <a href="https://scrooch-project.github.io">
-    <img alt="Scrooch Logo" src="[https://avatars.githubusercontent.com/u/254018491?v=4)">
   </a>
 </p>
 
