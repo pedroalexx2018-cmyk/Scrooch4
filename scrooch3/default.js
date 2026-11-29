@@ -25,7 +25,7 @@
 
             console.log("✅ CattyMod default project loaded!");
         } catch (err) {
-            console.error("❌ Error loading CattyMod project:", err);
+            console.error("❌ Errrrrrrrrrrrrr loading CattyMod project:", err);
         }
     }
 
