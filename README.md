@@ -8,7 +8,7 @@
 </h1>
 
 <p align="center">
-  An Easy Framework to make cool Scratch Mods!
+  Uma estrutura simples para criar mods incríveis no Scratch!
 </p>
 
 <p align="center">
